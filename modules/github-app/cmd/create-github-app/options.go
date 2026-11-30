@@ -33,11 +33,11 @@ func (l *repositoryList) String() string {
 }
 
 func (l *repositoryList) Set(value string) error {
-	owner, name, isFound := strings.Cut(value, "/")
-	if !isFound || owner == "" || name == "" || strings.Contains(name, "/") {
-		return fmt.Errorf("repository must be <owner>/<name>, got %q", value)
+	repo, err := gh.ParseRepository(value)
+	if err != nil {
+		return err
 	}
-	*l = append(*l, gh.Repository{Owner: owner, Name: name})
+	*l = append(*l, repo)
 	return nil
 }
 

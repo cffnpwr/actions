@@ -29,3 +29,24 @@ Create a GitHub App as follows.
 
 After the installation, `create-github-app` writes the Client ID and the private key to the destination.
 Finally, it prints the slug, the App ID, and the Client ID of the created GitHub App to the standard output.
+
+## seal-github-secret
+
+`seal-github-secret` encrypts the secret value read from the standard input with the public key of a repository or an environment, and writes it to a file.
+It does not store the secret on GitHub.
+The file is a JSON that has the values for `key_id` and `value_encrypted` of `github_actions_secret` and `github_actions_environment_secret` in Terraform.
+
+```sh
+go run github.com/cffnpwr/actions/modules/github-app/cmd/seal-github-secret@<SHA> \
+  --repo cffnpwr/dotfiles \
+  --environment nix-cache \
+  --name NIX_SIGNING_KEY \
+  --output-dir terraform/bootstrap/secrets < <path to the value>
+```
+
+With `--environment`, it writes to `<output-dir>/environments/<environment>/<name>.json`.
+Without `--environment`, it encrypts the value as a repository secret and writes to `<output-dir>/repository/<name>.json`.
+The public key differs for each environment, so create the environment before encrypting.
+Trailing newlines of the standard input are not included in the secret value.
+
+It looks for the GitHub token in the `GH_TOKEN` environment variable, the `GITHUB_TOKEN` environment variable, and the configuration file of `gh`, in this order.

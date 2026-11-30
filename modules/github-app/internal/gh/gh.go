@@ -7,6 +7,7 @@ import (
 	"errors"
 	"fmt"
 	"net/http"
+	"strings"
 
 	"github.com/cli/go-gh/v2/pkg/auth"
 	"github.com/google/go-github/v93/github"
@@ -20,6 +21,20 @@ var ErrNoToken = errors.New("no GitHub token found")
 type Repository struct {
 	Owner string
 	Name  string
+}
+
+// SealedSecret はTerraformのgithub_actions_secret・github_actions_environment_secretが受け取る暗号化済みのsecret
+type SealedSecret struct {
+	KeyID          string `json:"key_id"`
+	ValueEncrypted string `json:"value_encrypted"`
+}
+
+func ParseRepository(value string) (Repository, error) {
+	owner, name, isFound := strings.Cut(value, "/")
+	if !isFound || owner == "" || name == "" || strings.Contains(name, "/") {
+		return Repository{}, fmt.Errorf("repository must be <owner>/<name>, got %q", value)
+	}
+	return Repository{Owner: owner, Name: name}, nil
 }
 
 func (r Repository) String() string {
@@ -105,6 +120,37 @@ func SetEnvironmentSecret(
 		return fmt.Errorf("set secret %s in environment %q: %v", name, env, err)
 	}
 	return nil
+}
+
+// SealSecret はGitHubに登録せずに、secretの値を公開鍵で暗号化する
+// envが空の場合はリポジトリの公開鍵、それ以外はenvironmentの公開鍵を使う
+func SealSecret(
+	ctx context.Context,
+	client *github.Client,
+	repo Repository,
+	env string,
+	value []byte,
+) (SealedSecret, error) {
+	var publicKey *github.PublicKey
+	var err error
+	if env == "" {
+		publicKey, _, err = client.Actions.GetRepoPublicKey(ctx, repo.Owner, repo.Name)
+		if err != nil {
+			return SealedSecret{}, fmt.Errorf("get public key of %s: %v", repo, err)
+		}
+	} else {
+		// NOTE: 公開鍵はenvironmentごとに異なる
+		publicKey, _, err = client.Actions.GetEnvPublicKey(ctx, repo.Owner, repo.Name, env)
+		if err != nil {
+			return SealedSecret{}, fmt.Errorf("get public key of environment %q: %v", env, err)
+		}
+	}
+
+	encryptedValue, err := encryptSecret(publicKey.GetKey(), value)
+	if err != nil {
+		return SealedSecret{}, fmt.Errorf("encrypt secret: %v", err)
+	}
+	return SealedSecret{KeyID: publicKey.GetKeyID(), ValueEncrypted: encryptedValue}, nil
 }
 
 // GitHub APIの要求に従い、Base64の公開鍵でlibsodiumのsealed boxとして暗号化する
