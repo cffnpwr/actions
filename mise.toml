@@ -6,7 +6,7 @@ yamlfmt = "0.21.0"
 zizmor = "1.33.1"
 "aqua:numtide/treefmt" = "2.6.0"
 go = "1.27.5"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 fd = "10.5.2"
 
 [settings]
