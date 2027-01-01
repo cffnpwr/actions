@@ -47,7 +47,7 @@ jobs:
           provider=$(echo "$MODEL" | cut -d/ -f1 | tr '[:lower:]' '[:upper:]')
           echo "${provider}_API_KEY=${LLM_API_KEY}" >> "$GITHUB_ENV"
 
-      - uses: anomalyco/opencode/github@e78283a2217c8c7501c5b45a4687ab1781f8e8c2 # v2.6.7
+      - uses: anomalyco/opencode/github@0bca64a044e2313bc4120aabb9b7eef995dcee1c # v2.7.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
