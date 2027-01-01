@@ -3,7 +3,7 @@ module github.com/cffnpwr/actions/modules/terraform-r2-backend
 go 1.27.5
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/cloudflare/cloudflare-go/v7 v7.15.0
 	go.yaml.in/yaml/v4 v4.0.0
 )
