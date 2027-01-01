@@ -8,7 +8,7 @@
         "@cffnpwr/commitlint-config": "2.0.0",
         "@commitlint/lint": "21.2.4",
         "@commitlint/load": "21.2.4",
-        "es-git": "0.7.0",
+        "es-git": "0.8.0",
       },
       "devDependencies": {
         "@cffnpwr/eslint-config": "2.1.0",
@@ -362,27 +362,27 @@
 
     "es-errors": ["es-errors@1.3.0", "", {}, "sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw=="],
 
-    "es-git": ["es-git@0.7.0", "", { "optionalDependencies": { "es-git-android-arm-eabi": "0.7.0", "es-git-android-arm64": "0.7.0", "es-git-darwin-arm64": "0.7.0", "es-git-darwin-x64": "0.7.0", "es-git-linux-arm64-gnu": "0.7.0", "es-git-linux-arm64-musl": "0.7.0", "es-git-linux-x64-gnu": "0.7.0", "es-git-linux-x64-musl": "0.7.0", "es-git-win32-arm64-msvc": "0.7.0", "es-git-win32-x64-msvc": "0.7.0" } }, "sha512-jAoLAkfNt6hHDuXYjiB6fcs5XPrBq4crEoQNlIYDeXkY+EmkEB20EBSRg/ynnzbF6us06GgC1p7nTU2s79lcMw=="],
+    "es-git": ["es-git@0.8.0", "", { "optionalDependencies": { "es-git-android-arm-eabi": "0.8.0", "es-git-android-arm64": "0.8.0", "es-git-darwin-arm64": "0.8.0", "es-git-darwin-x64": "0.8.0", "es-git-linux-arm64-gnu": "0.8.0", "es-git-linux-arm64-musl": "0.8.0", "es-git-linux-x64-gnu": "0.8.0", "es-git-linux-x64-musl": "0.8.0", "es-git-win32-arm64-msvc": "0.8.0", "es-git-win32-x64-msvc": "0.8.0" } }, "sha512-xysQSoexjNv4nSWaGzN2S3iad99+uYuB8FMkdMZUyHM2P6i/VkUk+MfYyrbQqbP5lIkIj0I5IMAkCZkxhzvbqQ=="],
 
-    "es-git-android-arm-eabi": ["es-git-android-arm-eabi@0.7.0", "", { "os": "android", "cpu": "arm" }, "sha512-D3CX7rsUPtERdo3mFgUgsKb9VHJdIY0+aC/YkFy8Bj3t2KZ40q5bUjmw/rSKct3rXc6qk+uopMUnCLDaC2Lwkw=="],
+    "es-git-android-arm-eabi": ["es-git-android-arm-eabi@0.8.0", "", { "os": "android", "cpu": "arm" }, "sha512-p3FSr6BHQqTO1PaHvXHol0JaIi8+r9JF0pvuJsiY562UnOH/NjvJ4VZWf4FQG8Pdm0SkuoR4sU0tqpCpU0I8kQ=="],
 
-    "es-git-android-arm64": ["es-git-android-arm64@0.7.0", "", { "os": "android", "cpu": "arm64" }, "sha512-lu5cNsOzPWYSHu817Gf0pai9qO7JuFjtca1lSSPYNj1chWbYGnR/aW+lsG6EUNdFupKxV4wR+LXtL/S+/44XjA=="],
+    "es-git-android-arm64": ["es-git-android-arm64@0.8.0", "", { "os": "android", "cpu": "arm64" }, "sha512-s6Fy3q3scYM1sqRuNB1cegDvUCHJN2+8PhmVREzeCLzek0gUBxQxfjnHlEbYsez46CRJxDu72YwNAAh56ECCrQ=="],
 
-    "es-git-darwin-arm64": ["es-git-darwin-arm64@0.7.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-rxdCTIXZGijanSTjRymuJUfPNAPD5XSJ+6dYhvJ76UsPMMgY/NIfdWhX6JkxhxMw+2FNQXOJao0Pv0Ezez5McQ=="],
+    "es-git-darwin-arm64": ["es-git-darwin-arm64@0.8.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-WRwvDUR0sc/xYbwvQe/1GTnzb2XaiLbmZdWsJElm01dNjxvQtD9IRAw4d5/Rve7LNhdcecS2jeNA9SzdSR3MlQ=="],
 
-    "es-git-darwin-x64": ["es-git-darwin-x64@0.7.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-NAL+eQU1BXe3zcsGg/fNniIZDkN9lE00NHdMZ+davv08rIMIr7MoUISla0Hhu9jDGRlXoazwZ+U0joO8NUhalA=="],
+    "es-git-darwin-x64": ["es-git-darwin-x64@0.8.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-e5fhPyNmLPXO/+A9b5UpTqFpl24O5LMrCDcEHQbutL63n9qkgSOdZ7Vn6tHCC9LsMg5oud8GBIa2y7dYETuVsg=="],
 
-    "es-git-linux-arm64-gnu": ["es-git-linux-arm64-gnu@0.7.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-k/V83qm/wwa3PIBwhaF/uzUjmIpDWVotYKXxYSVuM5z/8+LF/7aOmDZtvmmKI/ZygjkBeFyDfWo2c/Drhq8GjA=="],
+    "es-git-linux-arm64-gnu": ["es-git-linux-arm64-gnu@0.8.0", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-Fi/NsIqSVE+XiJ475cyj6ybN5vhWX81i96lwILRaadh/u/ItlJHIa1X/tTH+P/dHQxeXLk4Opq7OP9gM3G1Lfg=="],
 
-    "es-git-linux-arm64-musl": ["es-git-linux-arm64-musl@0.7.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-+Pub90emhmy00iS14GEC0T09mzI9QIVWUnAfHeFSQbi+UrWH0d90flk93oG002KkOQOuUGOuARED1jUxE3HQrw=="],
+    "es-git-linux-arm64-musl": ["es-git-linux-arm64-musl@0.8.0", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-YJbQ7XYiw2TlA9HtM+AbGQsDBwWGP472JRlXN2xL7DcQb1oib/ahs1xxSP3gPcfrXaMKJ8gpRLtVaMj10w+ykw=="],
 
-    "es-git-linux-x64-gnu": ["es-git-linux-x64-gnu@0.7.0", "", { "os": "linux", "cpu": "x64" }, "sha512-gU/K5w+wYaghxMXGIrDGRqNMpl3i6zOjlXm8rqYh91PmuHipcAIYeVBqpQmtvEBMMXTYqOhIN6uqmOGLeOekDQ=="],
+    "es-git-linux-x64-gnu": ["es-git-linux-x64-gnu@0.8.0", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-guST4UxXIYZ0KZDNxMaMim6QCsweLOAGB4UDCiUnexOVTEtJycl9Y761GH7Ymd0gpXBkLHtArKXLpgkTS2WMKg=="],
 
-    "es-git-linux-x64-musl": ["es-git-linux-x64-musl@0.7.0", "", { "os": "linux", "cpu": "x64" }, "sha512-lYGoF5dPGPZkXvOOtVETQzODeN2CrTKC/KCSFJVN3CxFjis4oA4mkw4RS9DHWKbgyzC5B44y2xgbPcr/0EaGdA=="],
+    "es-git-linux-x64-musl": ["es-git-linux-x64-musl@0.8.0", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-AP0f6H7vxmzhbvC1FNAUQnaBN0tnPfLk5sHOScPDffrhjtP5vrKVBmIvyfelOCPrHKJwhZpZwlRjuwqF8K4SzA=="],
 
-    "es-git-win32-arm64-msvc": ["es-git-win32-arm64-msvc@0.7.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-e2KK1EPiDzFdT4zQmR2bkVl/Bu9+5MmP+x03T6GHfSXmBcdBn2VNl4ydChSwjvrGGNB6HrQRrJdbpx1ihNfSqg=="],
+    "es-git-win32-arm64-msvc": ["es-git-win32-arm64-msvc@0.8.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-n5YiPl2wIesXXA9B48qg17nnrmdKoWIL0VPrqbCAdm++IGSvi00xPIHcsiWrbQjLTmfjvqZpdFoA/kPfkJZzZg=="],
 
-    "es-git-win32-x64-msvc": ["es-git-win32-x64-msvc@0.7.0", "", { "os": "win32", "cpu": "x64" }, "sha512-es4WKMEVoZAm6NlxSXZj829aFemksFpHU9BuBuQWJE2BqPt4QEEDprM4MyggYH6x47uyYEaJtZgSn59+zWIaLg=="],
+    "es-git-win32-x64-msvc": ["es-git-win32-x64-msvc@0.8.0", "", { "os": "win32", "cpu": "x64" }, "sha512-ZHSRCQViJn0E8WWi+mpCPgzUcMkyaJFy33nNuTMIHQ+AR2NhIu4t+e70h9oY2uj9lpzQIBkRRIXPoVaaRsv/Bg=="],
 
     "es-object-atoms": ["es-object-atoms@1.1.2", "", { "dependencies": { "es-errors": "^1.3.0" } }, "sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw=="],
 
