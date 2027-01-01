@@ -10,7 +10,7 @@
     "@cffnpwr/commitlint-config": "2.0.0",
     "@commitlint/lint": "21.2.4",
     "@commitlint/load": "21.2.4",
-    "es-git": "0.7.0"
+    "es-git": "0.8.0"
   },
   "devDependencies": {
     "@cffnpwr/eslint-config": "2.1.0",
